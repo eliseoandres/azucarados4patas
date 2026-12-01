@@ -1,15 +1,8 @@
 ---
-title: Azucarados 4 Patas en La Noche de los Museos 2026
+title: Estuvimos presentes en La Noche de los Museos 2026
 date: 2026-11-14
 tema: Eventos
 description: >-
-  Azucarados 4 Patas en La Noche de los Museos 2026
-
-
-  Una oportunidad para compartir nuestra causa, generar conciencia y seguir
-  visibilizando la diabetes en perros y gatos.
-
-
   El sábado 14 de noviembre tuvimos la oportunidad de participar de una nueva
   edición de La Noche de los Museos, uno de los encuentros culturales más
   importantes de la Ciudad de Buenos Aires.
