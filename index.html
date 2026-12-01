@@ -6,7 +6,7 @@ description: >-
   brindarte apoyo, recomendaciones e insumos sin costo para parte de su tratamiento, (con receta veterinaria)
   leé nuestras guías, las novedades y sumate a la comunidad en Instagram.
 ---
-{%- assign guia = site.posts | where: "tema", site.data.temas[0] | last -%}
+{%- assign guia = site.posts | where: "tema", "Signos" | last -%}
 
 <!-- 1 · PORTADA -->
 <section class="hero" aria-labelledby="hero-titulo">
@@ -86,7 +86,7 @@ description: >-
         consultá cuanto antes.
       </p>
       <div class="aviso__actions">
-        <a class="btn btn--azul" href="{% if guia %}{{ guia.url | relative_url }}{% else %}{{ '/blog/' | relative_url }}{% endif %}"><span>Lee las notas completas</span></a>
+        <a class="btn btn--azul" href="{% if guia %}{{ guia.url | relative_url }}{% else %}{{ '/blog/' | relative_url }}{% endif %}"><span>Leé la guía completa</span></a>
         {% include instagram-button.html label="Encontranos en Instagram" style="outline" %}
       </div>
     </aside>
