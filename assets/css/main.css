@@ -77,7 +77,8 @@ a:hover { color: var(--azul); }
 .hero a:not(.btn) { color: #fff; font-weight: 800; }
 .hero__visual { position: relative; display: grid; justify-items: center; gap: 1.25rem; }
 .ring { position: relative; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; }
-.ring--hero { width: min(100%, 22rem); background: #fff; color: var(--azul); padding: 24%; box-shadow: 0 0 0 .9rem var(--azul), 0 0 0 1.9rem var(--azul-claro); }
+.ring .paw { width: 52%; height: auto; }
+.ring--hero { width: min(100%, 22rem); background: #fff; color: var(--azul); padding: 0; box-shadow: 0 0 0 .9rem var(--azul), 0 0 0 1.9rem var(--azul-claro); }
 .hero__note { background: var(--azul-claro); color: var(--texto); border-radius: var(--radio); padding: .9rem 1.1rem; font-size: .95rem; margin: 1.5rem 0 0; max-width: 20rem; }
 .hero__note strong { color: var(--azul-profundo); }
 @media (max-width: 52rem) {
