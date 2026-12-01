@@ -15,10 +15,11 @@ layout: default
     </p>
   </header>
 
+  {%- capture ruta_img %}src="{{ site.baseurl }}/assets/{% endcapture %}
   <div class="prose" itemprop="articleBody">
-    {{ content }}
+    {{ content | replace: 'src="/assets/', ruta_img }}
   </div>
-
+  
   <aside class="aviso aviso--post" aria-label="Aviso importante">
     <strong>Esta nota es informativa.</strong>
     No reemplaza la consulta veterinaria ni sirve para diagnosticar. Ante cualquier duda sobre la salud de tu perro o gato, consultá con tu veterinario de confianza.
