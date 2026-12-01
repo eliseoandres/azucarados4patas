@@ -1,7 +1,7 @@
 ---
 title: "Marjorie: la perrita que dejó una huella en la historia de la insulina"
 date: 2026-11-01
-tema: Cuidados
+tema: Eventos
 description: >-
   Su historia se remonta a 1921, en la Universidad de Toronto, Canadá. Su
   participación en las investigaciones que permitieron desarrollar la insulina
