@@ -16,6 +16,8 @@ Este reconocimiento pone en valor el trabajo que venimos realizando desde Azucar
 
 Lo recibimos con mucha alegría y, sobre todo, con la responsabilidad de seguir trabajando para que cada vez más personas conozcan esta problemática.
 
+![Recibimos el certificado de declaración de interés educativo por la Legislatura Porteña](/assets/img/blog/Interes_educativo_legislatura.webp)
+
 ## Una comunidad que nació para ayudar
 
 Azucarados 4 Patas comenzó en 2020, a partir de una necesidad concreta: acompañar a las familias que tenían animales diabéticos y encontraban dificultades para acceder a los insumos necesarios para sus tratamientos.
