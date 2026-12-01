@@ -31,6 +31,7 @@ content:
         type: select
         options:
           values:
+            - Eventos
             - Signos
             - Rutina diaria
             - Cuidados
