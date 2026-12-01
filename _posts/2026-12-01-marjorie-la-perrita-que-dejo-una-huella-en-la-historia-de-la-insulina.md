@@ -37,7 +37,7 @@ A partir de entonces, la diabetes dejó de ser una enfermedad inevitablemente mo
 
 ## Recordar también es reconocer
 
-La historia de Marjorie merece ser contada. Su participación fue parte de un proceso científico que involucró a numerosos animales y ++que también tuvo un costo muy alto para ellos.++
+La historia de Marjorie merece ser contada. Su participación fue parte de un proceso científico que involucró a numerosos animales y que también tuvo un costo muy alto para ellos.
 
 Hoy, cuando hablamos de diabetes en perros y gatos, recordamos que los animales forman parte de esta historia desde sus comienzos.
 
