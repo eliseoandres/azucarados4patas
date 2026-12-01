@@ -15,6 +15,8 @@ En ese contexto, los científicos Frederick Banting y Charles Best comenzaron un
 
 Entre los animales utilizados en aquellas investigaciones hubo una perrita que pasó a la historia: **Marjorie**.
 
+![Perrita Marjorie primera perrita en vivir gracias a la insulina](/assets/img/blog/marjorie.webp)
+
 ## Una vida que ayudó a cambiar la historia
 
 En noviembre de 1921, Marjorie fue sometida a una intervención mediante la cual le extirparon el páncreas. Sin este órgano, desarrolló diabetes y los investigadores comenzaron a administrarle extractos pancreáticos que contenían insulina.
