@@ -54,19 +54,3 @@ Conviene contrastar las IP con la documentación oficial de GitHub Pages ("Manag
 3. Al guardar, Pages CMS hace el commit y GitHub Pages republica el sitio en un par de minutos.
 
 Los campos y los temas disponibles se definen en `.pages.yml`. Si agregás un tema nuevo, sumalo también en `_data/temas.yml`.
-
-## 4. Verlo en tu computadora (opcional)
-
-```bash
-bundle install
-bundle exec jekyll serve
-# http://localhost:4000
-```
-
-## Pendientes a validar con la organización
-
-- Colores y logo oficiales (los colores actuales vienen del brief; el favicon usa el azul real del logo).
-- Cifras, fechas y número de animales asistidos: por ahora **no se publica ninguna**.
-- Descripción exacta del proceso para pedir ayuda y recibir insumos (sección "Cómo funciona la red").
-- Revisión veterinaria del artículo de ejemplo antes de difundirlo.
-- Sumar fotos reales (con autorización) en `assets/img/`.
