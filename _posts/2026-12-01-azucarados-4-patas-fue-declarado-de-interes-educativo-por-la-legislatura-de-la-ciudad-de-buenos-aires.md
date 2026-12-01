@@ -1,14 +1,10 @@
 ---
 title: >-
-  Azucarados 4 Patas fue declarado de Interés Educativo por la Legislatura de la
-  Ciudad de Buenos Aires
+  Fuimos declarados de Interés Educativo por la Legislatura de la Ciudad de
+  Buenos Aires
 date: 2026-11-02
 tema: Eventos
 description: >-
-  Azucarados 4 Patas fue declarado de Interés Educativo por la Legislatura de la
-  Ciudad de Buenos Aires
-
-
   Un reconocimiento a nuestro trabajo de concientización, educación y
   acompañamiento de familias con perros y gatos diabéticos.
 ---
