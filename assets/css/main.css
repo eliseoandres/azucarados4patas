@@ -46,6 +46,7 @@ a:hover { color: var(--azul); }
 .btn--coral:hover { background: #f0a58d; color: var(--texto); }
 .btn--azul { background: var(--azul-profundo); color: #fff; }
 .btn--azul:hover { background: var(--texto); color: #fff; }
+.btn-row { display: flex; flex-wrap: wrap; gap: .75rem; }
 .btn--blanco { border-color: rgba(255,255,255,.85); color: #fff; }
 .btn--blanco:hover { background: #fff; color: var(--azul-profundo); }
 .btn--outline { border-color: var(--azul-profundo); color: var(--azul-profundo); background: transparent; }
@@ -56,7 +57,7 @@ a:hover { color: var(--azul); }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--azul-claro); }
 .site-header__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--azul-profundo); }
-.brand__mark { width: 2.4rem; height: 2.4rem; padding: .45rem; border-radius: 50%; background: var(--azul); color: #fff; flex: none; }
+.brand__mark { width: 2.4rem; height: 2.4rem; border-radius: 50%; object-fit: contain; display: block; flex: none; }
 .brand__name { font-weight: 900; font-size: 1.15rem; line-height: 1.05; }
 .brand__name span { display: block; font-weight: 700; font-size: .8rem; letter-spacing: .02em; color: var(--azul); }
 .nav { display: flex; align-items: center; gap: .25rem; }
@@ -64,8 +65,29 @@ a:hover { color: var(--azul); }
 .nav__link:hover { background: var(--azul-claro); color: var(--azul-profundo); }
 .nav__ig { margin-left: .5rem; padding: .5rem 1.1rem; border-radius: 999px; background: var(--coral); color: var(--texto); font-weight: 800; text-decoration: none; }
 .nav__ig:hover { background: #f0a58d; color: var(--texto); }
+.nav__fb { margin-left: .35rem; padding: .5rem 1.1rem; border-radius: 999px; background: var(--azul-profundo); color: #fff; font-weight: 800; text-decoration: none; }
+.nav__fb:hover { background: var(--texto); color: #fff; }
+.nav__ig, .nav__fb { display: inline-flex; align-items: center; gap: .4rem; }
+.nav__icon { display: none; width: 1.2rem; height: 1.2rem; flex: none; }
 @media (max-width: 52rem) { .nav__link--sec { display: none; } }
-@media (max-width: 26rem) { .brand__name span { display: none; } }
+@media (max-width: 26rem) {
+  .brand__name span { display: none; }
+  .brand { gap: .5rem; }
+  .brand__name { font-size: 1rem; }
+  .site-header__bar { gap: .5rem; }
+  .nav { gap: 0; }
+  .nav__link { padding: .5rem .5rem; }
+}
+@media (max-width: 22rem) {
+  .brand__mark { width: 2.1rem; height: 2.1rem; }
+  .brand__name { font-size: .9rem; }
+}
+/* En pantallas angostas los botones de redes quedan solo con el ícono */
+@media (max-width: 40rem) {
+  .nav__ig, .nav__fb { margin-left: .25rem; padding: .5rem .6rem; }
+  .nav__icon { display: block; }
+  .nav__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 
 /* ── Portada ── */
 .hero { background: var(--azul); color: #fff; padding-block: clamp(3rem, 8vw, 6rem); overflow: hidden; }
@@ -78,6 +100,7 @@ a:hover { color: var(--azul); }
 .hero__visual { position: relative; display: grid; justify-items: center; gap: 1.25rem; }
 .ring { position: relative; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; }
 .ring .paw { width: 52%; height: auto; }
+.ring__logo { width: 100%; height: 100%; padding: 6%; object-fit: contain; border-radius: 50%; display: block; }
 .ring--hero { width: min(100%, 22rem); background: #fff; color: var(--azul); padding: 0; box-shadow: 0 0 0 .9rem var(--azul), 0 0 0 1.9rem var(--azul-claro); }
 .hero__note { background: var(--azul-claro); color: var(--texto); border-radius: var(--radio); padding: .9rem 1.1rem; font-size: .95rem; margin: 1.5rem 0 0; max-width: 20rem; }
 .hero__note strong { color: var(--azul-profundo); }
@@ -164,6 +187,13 @@ a:hover { color: var(--azul); }
 .cierre__links a:hover { border-color: #fff; color: #fff; }
 .cierre a:focus-visible { outline-color: #fff; }
 @media (max-width: 52rem) { .cierre__grid { grid-template-columns: 1fr; } }
+
+/* ── Radio ── */
+.radio__kicker { margin: 0 0 .5rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .9rem; color: var(--azul); }
+.radio__horarios { list-style: none; margin: 0 0 1.25rem; padding: 0; display: grid; gap: .5rem; }
+.radio__horarios li { background: #fff; border-left: .35rem solid var(--celeste); border-radius: 0 var(--radio) var(--radio) 0; padding: .7rem 1.1rem; font-size: 1.15rem; max-width: 24rem; }
+.radio__team { font-size: .98rem; }
+.radio__url { margin: 1rem 0 0; font-size: .95rem; }
 
 /* ── Pie ── */
 .site-footer { background: var(--texto); color: #e8eef4; padding-block: 2rem; font-size: .92rem; }

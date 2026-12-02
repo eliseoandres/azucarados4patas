@@ -25,7 +25,7 @@ Esas dudas son parte de una experiencia que conocemos muy bien en Azucarados 4 P
 
 La diabetes cambia algunas cosas de nuestra vida cotidiana, pero no significa que nuestra mascota deje de disfrutarla.
 
-Con un tratamiento adecuado y seguimiento veterinario, muchos perros y gatos diabéticos pueden continuar jugando, paseando, compartiendo momentos con su familia y disfrutando de sus actividades habituales.
+Con un tratamiento adecuado y seguimiento veterinario, muchos perros y gatos con diabetes pueden continuar jugando, paseando, compartiendo momentos con su familia y disfrutando de sus actividades habituales.
 
 Lo importante es aprender a reconocer sus necesidades y construir una rutina de cuidados.
 

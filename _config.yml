@@ -20,12 +20,19 @@ timezone: America/Argentina/Buenos_Aires
 instagram: azucarados4patas
 instagram_url: "https://www.instagram.com/azucarados4patas/"
 
+# Facebook de la asociación
+facebook_url: "https://www.facebook.com/azucaradosdiabetescuatropatas"
+
+# Programa de radio
+radio_url: "http://www.radiojar.com.ar/"
+
 # Datos para SEO (jekyll-seo-tag genera Open Graph, Twitter Card y JSON-LD)
 logo: /assets/img/icon-512.png
 social:
   name: Azucarados 4 Patas
   links:
     - "https://www.instagram.com/azucarados4patas/"
+    - "https://www.facebook.com/azucaradosdiabetescuatropatas"
 
 markdown: kramdown
 kramdown:

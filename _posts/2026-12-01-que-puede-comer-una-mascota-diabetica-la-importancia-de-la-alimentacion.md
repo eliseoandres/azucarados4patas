@@ -64,7 +64,7 @@ La dieta no trabaja de manera aislada. Forma parte de un conjunto de cuidados qu
 
 En nuestro trabajo de difusión, buscamos acercar información para que las familias puedan tomar decisiones con mayor seguridad.
 
-Por eso, en uno de nuestros programas de Azucarados 4 Patas en el Aire abordamos específicamente la alimentación de perros y gatos diabéticos junto a la especialista en nutrición veterinaria, Dra. Alejandra Lorenzo Smirnoff.
+Por eso, en uno de nuestros programas de Azucarados 4 Patas en el Aire abordamos específicamente la alimentación de perros y gatos con diabetes junto a la especialista en nutrición veterinaria, Dra. Alejandra Lorenzo Smirnoff.
 
 Creemos que aprender de profesionales y compartir esos conocimientos ayuda a mejorar la vida de nuestros compañeros.
 

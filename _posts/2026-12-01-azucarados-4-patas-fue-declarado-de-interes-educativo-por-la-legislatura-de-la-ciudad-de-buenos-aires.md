@@ -6,9 +6,9 @@ date: 2026-11-02
 tema: Eventos
 description: >-
   Un reconocimiento a nuestro trabajo de concientización, educación y
-  acompañamiento de familias con perros y gatos diabéticos.
+  acompañamiento de familias con perros y gatos con diabetes.
 ---
-**Un reconocimiento a nuestro trabajo de concientización, educación y acompañamiento de familias con perros y gatos diabéticos.**
+**Un reconocimiento a nuestro trabajo de concientización, educación y acompañamiento de familias con perros y gatos con diabetes.**
 
 Hay reconocimientos que representan mucho más que una distinción. Para nosotros, la declaración de Interés Educativo otorgada por la Legislatura de la Ciudad Autónoma de Buenos Aires es uno de ellos.
 
@@ -54,7 +54,7 @@ Nada de esto sería posible sin el compromiso colectivo.
 
 Recibimos esta distinción con orgullo y gratitud, pero también como un incentivo para seguir creciendo, generando espacios de aprendizaje y acompañando a quienes más lo necesitan.
 
-**Nuestro objetivo sigue siendo el mismo desde el primer día: que ningún perro o gato diabético se quede sin la oportunidad de recibir su tratamiento.**
+**Nuestro objetivo sigue siendo el mismo desde el primer día: que ningún perro o gato con diabetes se quede sin la oportunidad de recibir su tratamiento.**
 
 Porque detrás de cada animal hay una familia, una historia y un vínculo que merece ser cuidado.
 

@@ -28,7 +28,10 @@ layout: default
   <section class="post__cta" aria-labelledby="cta-post">
     <h2 id="cta-post">¿Te quedó una duda? Charlemos.</h2>
     <p>Contanos tu caso por Instagram. Hay otras familias que ya pasaron por lo mismo y quieren acompañarte.</p>
-    {% include instagram-button.html label="Escribinos por Instagram" style="coral" %}
+    <div class="btn-row">
+      {% include instagram-button.html label="Escribinos por Instagram" style="coral" %}
+      {% include facebook-button.html style="outline" %}
+    </div>
   </section>
 
   <p class="post__back"><a href="{{ '/blog/' | relative_url }}">Ver todas las notas</a></p>

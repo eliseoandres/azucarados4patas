@@ -18,15 +18,17 @@ description: >-
       </p>
       <div class="hero__actions">
         {% include instagram-button.html label="Escribinos por Instagram" style="coral" %}
+        {% include facebook-button.html style="blanco" %}
         <a class="btn btn--blanco" href="#las-4-p"><span>Conocé las 4 P</span></a>
       </div>
       <p class="hero__handle">
-        Nos encontramos todos los días en <a href="{{ site.instagram_url }}" target="_blank" rel="noopener">@{{ site.instagram }}</a>:
+        Nos encontramos todos los días en <a href="{{ site.instagram_url }}" target="_blank" rel="noopener">@{{ site.instagram }}</a>
+        y en <a href="{{ site.facebook_url }}" target="_blank" rel="noopener">Facebook</a>:
         novedades, consultas y compañía.
       </p>
     </div>
     <div class="hero__visual" aria-hidden="true">
-      <div class="ring ring--hero">{% include paw.html %}</div>
+      <div class="ring ring--hero"><img class="ring__logo" src="{{ '/assets/img/logo-perrita.webp' | relative_url }}" alt="" width="724" height="740"></div>
       <p class="hero__note"><strong>Azucaradito:</strong> así les decimos con cariño a los perros y gatos con diabetes.</p>
     </div>
   </div>
@@ -87,6 +89,7 @@ description: >-
       <div class="aviso__actions">
         <a class="btn btn--azul" href="{% if guia %}{{ guia.url | relative_url }}{% else %}{{ '/blog/' | relative_url }}{% endif %}"><span>Leé la guía completa</span></a>
         {% include instagram-button.html label="Encontranos en Instagram" style="outline" %}
+        {% include facebook-button.html label="Encontranos en Facebook" style="outline" %}
       </div>
     </aside>
   </div>
@@ -168,8 +171,9 @@ description: >-
         </ul>
         <p class="red-foot__note">La ayuda depende de las donaciones que recibimos, por eso no podemos prometer disponibilidad inmediata de insumos.</p>
       </div>
-      <div class="red-foot__cta">
+      <div class="red-foot__cta btn-row">
         {% include instagram-button.html label="Sumate en Instagram" style="azul" %}
+        {% include facebook-button.html label="Sumate en Facebook" style="outline" %}
       </div>
     </div>
   </div>
@@ -217,7 +221,10 @@ description: >-
         Un diagnóstico no es una condena: con cuidados, información y una comunidad cerca, tu compañero de cuatro patas
         puede tener una vida plena. Esta casa tiene la puerta abierta.
       </p>
-      {% include instagram-button.html label="Sumate a la comunidad en Instagram" style="coral" %}
+      <div class="btn-row">
+        {% include instagram-button.html label="Sumate a la comunidad en Instagram" style="coral" %}
+        {% include facebook-button.html label="Sumate en Facebook" style="blanco" %}
+      </div>
     </div>
     <nav class="cierre__links" aria-label="Secciones del sitio">
       <a href="#las-4-p">Las 4 P</a>
@@ -225,5 +232,30 @@ description: >-
       <a href="#la-red">Cómo funciona la red</a>
       <a href="{{ '/blog/' | relative_url }}">Blog: Dejando huella</a>
     </nav>
+  </div>
+</section>
+
+<!-- 7 · RADIO -->
+<section class="sec sec--crema radio" id="radio" aria-labelledby="radio-titulo">
+  <div class="wrap radio__grid">
+    <div>
+      <p class="radio__kicker">Azucarados 4 Patas en el aire</p>
+      <h2 id="radio-titulo" class="sec__title">La radio se tiñe de azul</h2>
+      <p class="sec__lead">
+        Escuchá nuestro programa en Radio JAR.
+      </p>
+      <ul class="radio__horarios" role="list">
+        <li><strong>Martes 20 hs</strong> · programa en vivo</li>
+        <li><strong>Sábados 11:30 hs</strong> · repetición</li>
+      </ul>
+      <p class="radio__team">
+        <strong>Conducción:</strong> Daniela y Carina<br>
+        <strong>Colaboración:</strong> Equipo Azucarados 4 Patas
+      </p>
+      <a class="btn btn--azul" href="{{ site.radio_url }}" target="_blank" rel="noopener">
+        <span>Escuchá Radio JAR</span><span class="sr-only">(se abre en una pestaña nueva)</span>
+      </a>
+      <p class="radio__url">www.radiojar.com.ar · A tu lado siempre</p>
+    </div>
   </div>
 </section>

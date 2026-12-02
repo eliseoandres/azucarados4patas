@@ -1,0 +1,11 @@
+{%- comment -%}
+  Uso: {% include facebook-button.html label="Texto" style="outline" %}
+  style: coral | azul | blanco | outline (igual que instagram-button.html)
+{%- endcomment -%}
+<a class="btn btn--{{ include.style | default: 'outline' }}" href="{{ site.facebook_url }}" target="_blank" rel="noopener">
+  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+    <path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/>
+  </svg>
+  <span>{{ include.label | default: "Seguinos en Facebook" }}</span>
+  <span class="sr-only">(se abre en una pestaña nueva)</span>
+</a>
