@@ -145,6 +145,8 @@ a:hover { color: var(--azul); }
 .trust__item { border-left: .35rem solid var(--celeste); padding: .15rem 0 .15rem 1.2rem; }
 .trust__item h3 { font-size: 1.2rem; margin-bottom: .25em; }
 .trust__item p { margin: 0; }
+.foto-comunidad { margin: 3rem 0 0; }
+.foto-comunidad img { display: block; width: 100%; height: auto; border-radius: var(--radio); }
 
 /* ── Cómo funciona la red ── */
 .steps { list-style: none; counter-reset: paso; margin: 0 0 2.5rem; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(4, 1fr); }
