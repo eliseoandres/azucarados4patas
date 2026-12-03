@@ -1,5 +1,5 @@
 ---
-title: "Vivir con una mascota diabética: no estamos solos"
+title: "Vivir con una mascota con diabetes: no estamos solos"
 date: 2026-12-01
 tema: Vida con diabetes animal
 description: >-

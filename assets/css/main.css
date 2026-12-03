@@ -63,9 +63,9 @@ a:hover { color: var(--azul); }
 .nav { display: flex; align-items: center; gap: .25rem; }
 .nav__link { padding: .5rem .75rem; border-radius: 999px; text-decoration: none; font-weight: 700; color: var(--texto); }
 .nav__link:hover { background: var(--azul-claro); color: var(--azul-profundo); }
-.nav__ig { margin-left: .5rem; padding: .5rem 1.1rem; border-radius: 999px; background: var(--coral); color: var(--texto); font-weight: 800; text-decoration: none; }
+.nav__ig { margin-left: .5rem; padding: .4rem .95rem; font-size: .95rem; border-radius: 999px; background: var(--coral); color: var(--texto); font-weight: 800; text-decoration: none; }
 .nav__ig:hover { background: #f0a58d; color: var(--texto); }
-.nav__fb { margin-left: .35rem; padding: .5rem 1.1rem; border-radius: 999px; background: var(--azul-profundo); color: #fff; font-weight: 800; text-decoration: none; }
+.nav__fb { margin-left: .3rem; padding: .4rem .95rem; font-size: .95rem; border-radius: 999px; background: var(--azul-profundo); color: #fff; font-weight: 800; text-decoration: none; }
 .nav__fb:hover { background: var(--texto); color: #fff; }
 .nav__ig, .nav__fb { display: inline-flex; align-items: center; gap: .4rem; }
 .nav__icon { display: none; width: 1.2rem; height: 1.2rem; flex: none; }
@@ -100,14 +100,14 @@ a:hover { color: var(--azul); }
 .hero__visual { position: relative; display: grid; justify-items: center; gap: 1.25rem; }
 .ring { position: relative; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; }
 .ring .paw { width: 52%; height: auto; }
-.ring__logo { width: 100%; height: 100%; padding: 6%; object-fit: contain; border-radius: 50%; display: block; }
-.ring--hero { width: min(100%, 22rem); background: #fff; color: var(--azul); padding: 0; box-shadow: 0 0 0 .9rem var(--azul), 0 0 0 1.9rem var(--azul-claro); }
+.ring__logo { position: absolute; inset: 0; width: 100%; height: 100%; padding: 5%; object-fit: contain; border-radius: 50%; display: block; }
+.ring--hero { width: min(100%, 22rem); background: #fff; color: var(--azul); padding: 0; box-shadow: 0 0 0 1rem var(--azul-claro); }
 .hero__note { background: var(--azul-claro); color: var(--texto); border-radius: var(--radio); padding: .9rem 1.1rem; font-size: .95rem; margin: 1.5rem 0 0; max-width: 20rem; }
 .hero__note strong { color: var(--azul-profundo); }
 @media (max-width: 52rem) {
   .hero__grid { grid-template-columns: 1fr; }
   .hero__visual { order: -1; justify-items: start; }
-  .ring--hero { width: 9rem; box-shadow: 0 0 0 .45rem var(--azul), 0 0 0 .9rem var(--azul-claro); margin: .9rem; }
+  .ring--hero { width: 9rem; box-shadow: 0 0 0 .5rem var(--azul-claro); margin: .9rem; }
   .hero__note { display: none; }
 }
 

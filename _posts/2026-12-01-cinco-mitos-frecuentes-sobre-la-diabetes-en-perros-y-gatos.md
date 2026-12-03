@@ -26,25 +26,25 @@ La diabetes mellitus es una enfermedad que puede afectar a distintos mamíferos.
 
 Nuestros animales también pueden necesitar controles de glucosa, cambios en su alimentación y tratamientos específicos.
 
-## Mito 2: Una mascota diabética no puede tener una buena calidad de vida
+## Mito 2: Una mascota con diabetes no puede tener una buena calidad de vida
 
 **Realidad: con tratamiento y seguimiento adecuados puede disfrutar de una vida plena.**
 
 El diagnóstico implica incorporar cuidados y controles, pero no significa que nuestra mascota deba dejar de jugar, pasear o compartir momentos con la familia.
 
-Muchos animales diabéticos mantienen una buena calidad de vida durante años.
+Muchos animales con diabetes mantienen una buena calidad de vida durante años.
 
 ## Mito 3: Si come mucho, no puede tener diabetes
 
 **Realidad: el aumento del apetito puede ser uno de los síntomas.**
 
-Una mascota diabética puede comer más de lo habitual y, al mismo tiempo, perder peso.
+Una mascota con diabetes puede comer más de lo habitual y, al mismo tiempo, perder peso.
 
 Esto sucede porque el organismo tiene dificultades para utilizar correctamente la glucosa como fuente de energía.
 
 Por eso debemos prestar atención cuando observamos cambios en el apetito y el peso.
 
-## Mito 4: Todas las mascotas diabéticas necesitan exactamente el mismo tratamiento
+## Mito 4: Todas las mascotas con diabetes necesitan exactamente el mismo tratamiento
 
 **Realidad: cada animal necesita un plan individualizado.**
 
@@ -70,7 +70,7 @@ Suspender o modificar la medicación por decisión propia puede poner en riesgo 
 
 En Azucarados 4 Patas creemos que compartir información confiable es fundamental para acompañar a las familias.
 
-No somos reemplazo de los profesionales veterinarios. Nuestro trabajo es difundir, orientar y construir una red solidaria para que ningún animal diabético quede sin posibilidades de tratamiento.
+No somos reemplazo de los profesionales veterinarios. Nuestro trabajo es difundir, orientar y construir una red solidaria para que ningún animal con diabetes quede sin posibilidades de tratamiento.
 
 **Cuanto más conocemos sobre la diabetes animal, mejor preparados estamos para cuidar a nuestros compañeros.**
 

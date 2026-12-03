@@ -20,7 +20,7 @@ Lo recibimos con mucha alegría y, sobre todo, con la responsabilidad de seguir 
 
 ## Una comunidad que nació para ayudar
 
-Azucarados 4 Patas comenzó en 2020, a partir de una necesidad concreta: acompañar a las familias que tenían animales diabéticos y encontraban dificultades para acceder a los insumos necesarios para sus tratamientos.
+Azucarados 4 Patas comenzó en 2020, a partir de una necesidad concreta: acompañar a las familias que tenían animales con diabetes y encontraban dificultades para acceder a los insumos necesarios para sus tratamientos.
 
 Lo que comenzó como un espacio de intercambio y colaboración fue creciendo hasta convertirse en una red solidaria que conecta a personas de distintos lugares del país.
 

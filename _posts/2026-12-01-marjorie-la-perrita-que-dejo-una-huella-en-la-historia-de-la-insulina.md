@@ -45,4 +45,4 @@ En **Azucarados 4 Patas** creemos que conocer nuestro pasado nos ayuda a compren
 
 **Marjorie no fue solamente una perrita que participó de un experimento. Su historia quedó ligada para siempre al descubrimiento de un tratamiento que transformó millones de vidas.**
 
-Hoy la recordamos y seguimos trabajando para que ningún animal diabético se quede sin la oportunidad de recibir su tratamiento.
+Hoy la recordamos y seguimos trabajando para que ningún animal con diabetes se quede sin la oportunidad de recibir su tratamiento.

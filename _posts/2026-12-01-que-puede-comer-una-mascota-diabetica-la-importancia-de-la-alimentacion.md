@@ -1,5 +1,5 @@
 ---
-title: ¿Qué puede comer una mascota diabética? La importancia de la alimentación
+title: ¿Qué puede comer una mascota con diabetes? La importancia de la alimentación
 date: 2026-11-29
 tema: Cuidados
 description: >-

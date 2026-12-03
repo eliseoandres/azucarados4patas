@@ -17,7 +17,7 @@ Para Azucarados 4 Patas, participar de este evento fue mucho más que estar pres
 
 ## Compartir información también es ayudar
 
-Desde que comenzamos nuestro camino, en 2020, trabajamos para acompañar a las familias que conviven con animales diabéticos. Sabemos que recibir este diagnóstico puede generar muchas dudas, preocupaciones y dificultades, especialmente cuando se trata de sostener un tratamiento a largo plazo.
+Desde que comenzamos nuestro camino, en 2020, trabajamos para acompañar a las familias que conviven con animales con diabetes. Sabemos que recibir este diagnóstico puede generar muchas dudas, preocupaciones y dificultades, especialmente cuando se trata de sostener un tratamiento a largo plazo.
 
 Por eso, nuestra tarea no se limita a recuperar y distribuir insumos. También buscamos informar, orientar y generar conciencia sobre la enfermedad.
 
@@ -33,7 +33,7 @@ Recuperamos insumos que ya no se utilizan, como insulina, glucómetros, tiras re
 
 Cada donación representa una oportunidad para otra familia. Cada persona que se suma fortalece esta red.
 
-Participar de La Noche de los Museos también nos permitió mostrar que detrás de Azucarados 4 Patas hay una comunidad comprometida, que trabaja para que ningún animal diabético quede sin posibilidades de tratamiento.
+Participar de La Noche de los Museos también nos permitió mostrar que detrás de Azucarados 4 Patas hay una comunidad comprometida, que trabaja para que ningún animal con diabetes quede sin posibilidades de tratamiento.
 
 Agradecemos a quienes hicieron posible nuestra participación y a todas las personas que se acercaron a conocer nuestra tarea.
 
